@@ -1,4 +1,6 @@
 /model
-/output
+/outputs
 
 ASHRAE_predictive_model.ipynb 
+
+best_model.keras
